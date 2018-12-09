@@ -1,4 +1,4 @@
-[KatChat??], is a Discord clone that allows gamers to interact with one another while either playing games or not.  This app provides text channels, private messages and voice chat channels.
+[KatChat??], is a Discord clone that allows gamers to interact with one another while either playing games or not.  This app allows users to create direct message channels, discourse channels, and join other chat channels that are hosted on servers.
 
 ## 1. New Account Creation (Sign Up), Login, and Demo User (2 Days)
 * User can create a new account, sign in and sign out
@@ -10,6 +10,18 @@
 * Server owners can edit their own servers
 * Users can join servers
 * Server owners can delete servers
+
+## 3. Channels (2-3 days)
+* Users can create multiple channels on one server
+* Server owners can modify or delete channels
+
+## 4. Chat/Messages (2-3 days)
+* Users can chat via text channels by sending messages
+* Messages can be edited or deleted by message owners
+* Users can only view currently activated(selected) channel messages
+
+
+
 
 
 
