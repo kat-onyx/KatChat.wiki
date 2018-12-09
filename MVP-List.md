@@ -5,7 +5,7 @@
 * User can demo the site by using the "demo user"
 * Users cannot use the site unless they are logged in
 
-2. Servers (2-3 days)
+## 2. Servers (2-3 days)
 * Users can create servers
 * Server owners can edit their own servers
 * Users can join servers
