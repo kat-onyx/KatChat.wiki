@@ -1,4 +1,4 @@
-# Discord Fullstack Project Wiki
+Discord Fullstack Project Wiki
 
 ### Design Docs
 -----------------
