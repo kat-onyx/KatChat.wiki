@@ -2,6 +2,7 @@ Discord Fullstack Project Wiki
 
 ## Discord Clone Design Docs
 -----------------
+* [MVP List](https://github.com/kat-onyx/Fullstack/wiki/MVP-List)
 * [Schema](https://github.com/kat-onyx/Fullstack/wiki/Discord-Fullstack-Schema)
 
 
