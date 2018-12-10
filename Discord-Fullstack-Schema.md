@@ -44,7 +44,8 @@ column name |  data type | details
 ------------|-------------|---------
 `id`             | integer | not null, primary key
 `body`       | string  | not null
-`author_id`          | string  | not null, indexed
+`author_id`          | t.integer  | not null, indexed
+`server_id`          | t.integer  | not null, indexed
 
 
 ## `direct message channel`
