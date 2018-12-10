@@ -4,6 +4,7 @@ Discord Fullstack Project Wiki
 -----------------
 * [MVP List](https://github.com/kat-onyx/Fullstack/wiki/MVP-List)
 * [Schema](https://github.com/kat-onyx/Fullstack/wiki/Discord-Fullstack-Schema)
+* [State Shape](https://github.com/kat-onyx/Fullstack/wiki/State-Shape)
 
 
 
