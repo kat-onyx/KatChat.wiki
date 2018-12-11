@@ -30,7 +30,7 @@ column name |  data type | details
 
 * `user_id` references `users` table
 * `server_id` references `servers` table
-* index on [:user_id, :server_id], unique: true
+* index on [`user_id`, `server_id`], unique: true
 
 ## `channels`
 
