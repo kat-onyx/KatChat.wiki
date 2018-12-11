@@ -5,21 +5,24 @@
 * User can demo the site by using the "demo user"
 * Users cannot use the site unless they are logged in
 
-## 2. Servers (2-3 days)
+## 2. Hosting on Heroku
+
+## 3. Servers (2-3 days)
 * Users can create servers
 * Server owners can edit their own servers
 * Users can join servers
 * Server owners can delete servers
 
-## 3. Channels (2-3 days)
+## 4. Channels (2-3 days)
 * Users can create multiple channels on one server
 * Server owners can modify or delete channels
 
-## 4. Chat/Messages (2-3 days)
+## 5. Chat/Messages (2-3 days)
 * Users can chat via text channels by sending messages
 * Messages can be edited or deleted by message owners
 * Users can only view currently activated(selected) channel messages
 
+## 6. Production README (0.5 Days)
 
 
 
