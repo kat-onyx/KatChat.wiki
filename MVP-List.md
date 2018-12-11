@@ -4,6 +4,9 @@
 * User can create a new account, sign in and sign out
 * User can demo the site by using the "demo user"
 * Users cannot use the site unless they are logged in
+* Adequate styling 
+* Smooth bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature.
 
 ## 2. Hosting on Heroku
 
@@ -12,15 +15,24 @@
 * Server owners can edit their own servers
 * Users can join servers
 * Server owners can delete servers
+* Adequate styling 
+* Smooth bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature.
 
 ## 4. Channels (2-3 days)
 * Users can create multiple channels on one server
 * Server owners can modify or delete channels
+* Adequate styling 
+* Smooth bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature.
 
 ## 5. Chat/Messages (2-3 days)
 * Users can chat via text channels by sending messages
 * Messages can be edited or deleted by message owners
 * Users can only view currently activated(selected) channel messages
+* Adequate styling 
+* Smooth bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature.
 
 ## 6. Production README (0.5 Days)
 
