@@ -12,7 +12,7 @@
     * `SessionForm`
 * `/signup`
     * `SessionForm`
-* `/signup`
+* `/signout`
     * `SessionForm`
 * `/users/:userId`
     * `ProfileComponent`
@@ -25,14 +25,13 @@
 * `/servers/:serverId`
     * `ServerShow`
     * `ChannelsIndex`
-        *`ChannelIndexItems`
+        * `ChannelIndexItems`
 * `/servers/:serverId/edit`
     * `ServerShow`
 * `/channels/new`
     * `ChannelForm`
 * `/channels/:channelId/edit`
     * `ChannelForm`
-* `/messages/new`
     * `MessagesForm`
-* `/messages/:messageId/edit`
-    * `MessagesForm`
+    * `MessagesIndex`
+        * `MessagesIndexItem`
