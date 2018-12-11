@@ -28,10 +28,13 @@
         * `ChannelIndexItems`
 * `/servers/:serverId/edit`
     * `ServerShow`
+* `/:serverId/channels/:channelId`
+    * `ChannelShow`
+    * `MessagesForm`
+    * `MessagesIndex`
+        * `MessagesIndexItem`
 * `/channels/new`
     * `ChannelForm`
 * `/channels/:channelId/edit`
     * `ChannelForm`
-    * `MessagesForm`
-    * `MessagesIndex`
-        * `MessagesIndexItem`
+   
