@@ -1,6 +1,6 @@
 [KatChat??], is a Discord clone that allows gamers to interact with one another while either playing games or not.  This app allows users to create direct message channels, discourse channels, and join other chat channels that are hosted on servers.
 
-## 1. New Account Creation (Sign Up), Login, and Demo User (2 Days)
+## 1. New Account Creation (Sign Up), Login, and Demo User/UserAuth (2 Days)
 * User can create a new account, sign in and sign out
 * User can demo the site by using the "demo user"
 * Users cannot use the site unless they are logged in
