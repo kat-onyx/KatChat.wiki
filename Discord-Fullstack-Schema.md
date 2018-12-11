@@ -48,8 +48,9 @@ column name |  data type | details
 `id`             | integer | not null, primary key
 `body`       | string  | not null
 `author_id`          | integer  | not null, indexed
-`server_id`          | integer  | not null, indexed
-* `server_id` references `servers` table
+`channel_id`          | integer  | not null, indexed
+`direct_message`      |boolean   | not null, default false
+* `channel_id` references `channels` table
 * `author_id` references `users` table
 
 ## `direct message channel`
@@ -66,6 +67,7 @@ column name |  data type | details
 `id`             | integer | not null, primary key
 `dm_channel_id` | integer| not null, indexed
 `user_id`          | string  | not null, indexed
+``
 * `dm_channel_id` references `direct_message_channel` table
 * `user_id` references `users` table
 
