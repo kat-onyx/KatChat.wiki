@@ -66,7 +66,7 @@
                 channelId: 3
             }
         },
-        serverMemberships: {
+        serverSubscription: {
             1: {
                 id: 1,
                 userId: 1,
