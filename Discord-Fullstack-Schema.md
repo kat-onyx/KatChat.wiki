@@ -16,7 +16,7 @@ column name |  data type | details
 ------------|-------------|---------
 `id`             | integer | not null, primary key
 `name`       | string  | not null, indexed
-`owner_id`          | integer  | not null
+`owner_id`          | integer  | not null, indexed
 
 * `owner_id` references `users` table
 
@@ -49,26 +49,20 @@ column name |  data type | details
 `body`       | string  | not null
 `author_id`          | integer  | not null, indexed
 `channel_id`          | integer  | not null, indexed
-`direct_message`      |boolean   | not null, default false
+
 * `channel_id` references `channels` table
 * `author_id` references `users` table
-
-## `direct message channel`
-
-column name |  data type | details  
-------------|-------------|---------
-`id`             | integer | not null, primary key
-
-
 
 ## `direct message channel sub`
 column name |  data type | details  
 ------------|-------------|---------
 `id`             | integer | not null, primary key
-`dm_channel_id` | integer| not null, indexed
+`channel_id` | integer| not null, indexed
 `user_id`          | string  | not null, indexed
-``
-* `dm_channel_id` references `direct_message_channel` table
+
+* index on [`channel_id`, `user_id`], unique true
+* `channel_id` references `channels` table
 * `user_id` references `users` table
 
+--Association b/w user and channel is determining whether channel is direct message or not.
 --Two users sharing the same dm channel? normal channel?
