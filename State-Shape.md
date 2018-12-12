@@ -66,23 +66,6 @@
                 channelId: 3
             }
         },
-        serverSubscription: {
-            1: {
-                id: 1,
-                userId: 1,
-                serverId: 1
-            },
-            2: {
-                id: 2,
-                userId: 2,
-                serverId: 2
-            },
-            3: {
-                id: 3,
-                userId: 2,
-                serverId: 1
-            }
-        }
     },
     ui: {
         loading: true/false
