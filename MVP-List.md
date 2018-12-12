@@ -10,7 +10,8 @@
 
 ## 2. Hosting on Heroku
 
-## 3. Servers (2-3 days)--CR(?)UD
+## 3. Servers (2 days)--CRUD
+* Provides CRUD services
 * Users can create servers
 * Server owners can update their own servers
 * Users can join servers
@@ -19,14 +20,14 @@
 * Smooth bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature.
 
-## 4. Channels (2-3 days)--CRUD
+## 4. Channels (2 days)--CRUD
 * Users can create multiple channels on one server
 * Server owners can update or destroy channels
 * Adequate styling 
 * Smooth bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature.
 
-## 5. Chat/Messages (2-3 days)--CRUD
+## 5. Messages (2 days)--CRUD
 * Users can chat via text channels by sending messages (Create)
 * Messages can be updated or destroyed by message owners
 * Users can only view currently activated(selected) channel messages
@@ -34,7 +35,12 @@
 * Smooth bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature.
 
-## 6. Production README (0.5 Days)
+## 6. Live Chat (1.5 days)
+* Users can live chat with other users by direct messaging.
+* Smooth bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature.
+
+## 7. Production README (0.5 Days)
 
 
 
