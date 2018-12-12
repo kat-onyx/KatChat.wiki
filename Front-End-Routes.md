@@ -18,8 +18,6 @@
     * `ProfileComponent`
     * `ServerSubIndex`
         * `ServerIndexItem`
-    * `FriendsIndex`
-        * `FriendsIndexItem`
 * `/servers/new`
     * `ServerForm`
 * `/servers/:serverId`
