@@ -15,7 +15,7 @@
 * `/signout`
     * `SessionForm`
 * `/servers/:serverId`
-    * `ServerShow`
+    * `ServerShow`or `ServerIndex`?
     * `ServerEdit` --modal
     * `ChannelsIndex`
         * `ChannelIndexItems`
