@@ -7,31 +7,22 @@
         * Footer
 
 * `/`
-    * `splash`
+    * `splash` --probably not doing this
 * `/login`
     * `SessionForm`
 * `/signup`
     * `SessionForm`
 * `/signout`
     * `SessionForm`
-* `/users/:userId`
-    * `ProfileComponent`
-    * `ServerSubIndex`
-        * `ServerIndexItem`
-* `/servers/new`
-    * `ServerForm`
 * `/servers/:serverId`
     * `ServerShow`
+    * `ServerEdit` --modal
     * `ChannelsIndex`
         * `ChannelIndexItems`
     * `ChannelShow`
+    * `ChannelForm` --modal to create new
+    * `ChannelEdit` --modal
     * `MessagesForm`
     * `MessagesIndex`
         * `MessagesIndexItem`
-* `/servers/:serverId/edit`
-    * `ServerShow`
-* `/channels/new`
-    * `ChannelForm`
-* `/channels/:channelId/edit`
-    * `ChannelForm`
    
