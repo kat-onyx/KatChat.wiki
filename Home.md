@@ -7,7 +7,7 @@ Discord Fullstack Project Wiki
 * [State Shape](https://github.com/kat-onyx/Fullstack/wiki/State-Shape)
 * [Backend Routes](https://github.com/kat-onyx/Fullstack/wiki/Backend-Routes)
 * [Frontend Routes and Components](https://github.com/kat-onyx/Fullstack/wiki/Front-End-Routes)
-* [Heroku Link](https://kat-chat.herokuapp.com/)
+* [Heroku: KatChat](https://kat-chat.herokuapp.com/)
 
 
 
